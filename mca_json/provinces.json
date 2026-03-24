@@ -1,0 +1,274 @@
+[
+  {
+    "code": "110000000",
+    "name": "北京市",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/北京市",
+    "year": 0
+  },
+  {
+    "code": "120000000",
+    "name": "天津市",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/天津市",
+    "year": 0
+  },
+  {
+    "code": "130000000",
+    "name": "河北省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/河北省",
+    "year": 0
+  },
+  {
+    "code": "140000000",
+    "name": "山西省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/山西省",
+    "year": 0
+  },
+  {
+    "code": "150000000",
+    "name": "内蒙古自治区",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/内蒙古自治区",
+    "year": 0
+  },
+  {
+    "code": "210000000",
+    "name": "辽宁省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/辽宁省",
+    "year": 0
+  },
+  {
+    "code": "220000000",
+    "name": "吉林省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/吉林省",
+    "year": 0
+  },
+  {
+    "code": "230000000",
+    "name": "黑龙江省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/黑龙江省",
+    "year": 0
+  },
+  {
+    "code": "310000000",
+    "name": "上海市",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/上海市",
+    "year": 0
+  },
+  {
+    "code": "320000000",
+    "name": "江苏省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/江苏省",
+    "year": 0
+  },
+  {
+    "code": "330000000",
+    "name": "浙江省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/浙江省",
+    "year": 0
+  },
+  {
+    "code": "340000000",
+    "name": "安徽省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/安徽省",
+    "year": 0
+  },
+  {
+    "code": "350000000",
+    "name": "福建省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/福建省",
+    "year": 0
+  },
+  {
+    "code": "360000000",
+    "name": "江西省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/江西省",
+    "year": 0
+  },
+  {
+    "code": "370000000",
+    "name": "山东省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/山东省",
+    "year": 0
+  },
+  {
+    "code": "410000000",
+    "name": "河南省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/河南省",
+    "year": 0
+  },
+  {
+    "code": "420000000",
+    "name": "湖北省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/湖北省",
+    "year": 0
+  },
+  {
+    "code": "430000000",
+    "name": "湖南省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/湖南省",
+    "year": 0
+  },
+  {
+    "code": "440000000",
+    "name": "广东省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/广东省",
+    "year": 0
+  },
+  {
+    "code": "450000000",
+    "name": "广西壮族自治区",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/广西壮族自治区",
+    "year": 0
+  },
+  {
+    "code": "460000000",
+    "name": "海南省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/海南省",
+    "year": 0
+  },
+  {
+    "code": "500000000",
+    "name": "重庆市",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/重庆市",
+    "year": 0
+  },
+  {
+    "code": "510000000",
+    "name": "四川省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/四川省",
+    "year": 0
+  },
+  {
+    "code": "520000000",
+    "name": "贵州省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/贵州省",
+    "year": 0
+  },
+  {
+    "code": "530000000",
+    "name": "云南省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/云南省",
+    "year": 0
+  },
+  {
+    "code": "540000000",
+    "name": "西藏自治区",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/西藏自治区",
+    "year": 0
+  },
+  {
+    "code": "610000000",
+    "name": "陕西省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/陕西省",
+    "year": 0
+  },
+  {
+    "code": "620000000",
+    "name": "甘肃省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/甘肃省",
+    "year": 0
+  },
+  {
+    "code": "630000000",
+    "name": "青海省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/青海省",
+    "year": 0
+  },
+  {
+    "code": "640000000",
+    "name": "宁夏回族自治区",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/宁夏回族自治区",
+    "year": 0
+  },
+  {
+    "code": "650000000",
+    "name": "新疆维吾尔自治区",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/新疆维吾尔自治区",
+    "year": 0
+  },
+  {
+    "code": "810000000",
+    "name": "香港特别行政区",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/香港特别行政区",
+    "year": 0
+  },
+  {
+    "code": "820000000",
+    "name": "澳门特别行政区",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/澳门特别行政区",
+    "year": 0
+  },
+  {
+    "code": "资料暂缺",
+    "name": "台湾省",
+    "parent_code": "0",
+    "level": 1,
+    "name_path": "全国/台湾省",
+    "year": 0
+  }
+]

@@ -1,0 +1,3586 @@
+[
+  {
+    "code": "110000000",
+    "name": "北京市",
+    "parent_code": "110000",
+    "level": 1,
+    "name_path": "全国/北京市",
+    "year": 0
+  },
+  {
+    "code": "110101000",
+    "name": "东城区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/东城区",
+    "year": 0
+  },
+  {
+    "code": "110102000",
+    "name": "西城区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/西城区",
+    "year": 0
+  },
+  {
+    "code": "110105000",
+    "name": "朝阳区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/朝阳区",
+    "year": 0
+  },
+  {
+    "code": "110106000",
+    "name": "丰台区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/丰台区",
+    "year": 0
+  },
+  {
+    "code": "110107000",
+    "name": "石景山区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/石景山区",
+    "year": 0
+  },
+  {
+    "code": "110108000",
+    "name": "海淀区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/海淀区",
+    "year": 0
+  },
+  {
+    "code": "110109000",
+    "name": "门头沟区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/门头沟区",
+    "year": 0
+  },
+  {
+    "code": "110111000",
+    "name": "房山区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/房山区",
+    "year": 0
+  },
+  {
+    "code": "110112000",
+    "name": "通州区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/通州区",
+    "year": 0
+  },
+  {
+    "code": "110113000",
+    "name": "顺义区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/顺义区",
+    "year": 0
+  },
+  {
+    "code": "110114000",
+    "name": "昌平区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/昌平区",
+    "year": 0
+  },
+  {
+    "code": "110115000",
+    "name": "大兴区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/大兴区",
+    "year": 0
+  },
+  {
+    "code": "110116000",
+    "name": "怀柔区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/怀柔区",
+    "year": 0
+  },
+  {
+    "code": "110117000",
+    "name": "平谷区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/平谷区",
+    "year": 0
+  },
+  {
+    "code": "110118000",
+    "name": "密云区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/密云区",
+    "year": 0
+  },
+  {
+    "code": "110119000",
+    "name": "延庆区",
+    "parent_code": "110000",
+    "level": 3,
+    "name_path": "全国/北京市/延庆区",
+    "year": 0
+  },
+  {
+    "code": "120000000",
+    "name": "天津市",
+    "parent_code": "120000",
+    "level": 1,
+    "name_path": "全国/天津市",
+    "year": 0
+  },
+  {
+    "code": "120101000",
+    "name": "和平区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/和平区",
+    "year": 0
+  },
+  {
+    "code": "120102000",
+    "name": "河东区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/河东区",
+    "year": 0
+  },
+  {
+    "code": "120103000",
+    "name": "河西区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/河西区",
+    "year": 0
+  },
+  {
+    "code": "120104000",
+    "name": "南开区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/南开区",
+    "year": 0
+  },
+  {
+    "code": "120105000",
+    "name": "河北区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/河北区",
+    "year": 0
+  },
+  {
+    "code": "120106000",
+    "name": "红桥区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/红桥区",
+    "year": 0
+  },
+  {
+    "code": "120110000",
+    "name": "东丽区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/东丽区",
+    "year": 0
+  },
+  {
+    "code": "120111000",
+    "name": "西青区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/西青区",
+    "year": 0
+  },
+  {
+    "code": "120112000",
+    "name": "津南区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/津南区",
+    "year": 0
+  },
+  {
+    "code": "120113000",
+    "name": "北辰区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/北辰区",
+    "year": 0
+  },
+  {
+    "code": "120114000",
+    "name": "武清区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/武清区",
+    "year": 0
+  },
+  {
+    "code": "120115000",
+    "name": "宝坻区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/宝坻区",
+    "year": 0
+  },
+  {
+    "code": "120116000",
+    "name": "滨海新区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/滨海新区",
+    "year": 0
+  },
+  {
+    "code": "120117000",
+    "name": "宁河区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/宁河区",
+    "year": 0
+  },
+  {
+    "code": "120118000",
+    "name": "静海区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/静海区",
+    "year": 0
+  },
+  {
+    "code": "120119000",
+    "name": "蓟州区",
+    "parent_code": "120000",
+    "level": 3,
+    "name_path": "全国/天津市/蓟州区",
+    "year": 0
+  },
+  {
+    "code": "130000000",
+    "name": "河北省",
+    "parent_code": "130000",
+    "level": 1,
+    "name_path": "全国/河北省",
+    "year": 0
+  },
+  {
+    "code": "130100000",
+    "name": "石家庄市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/石家庄市",
+    "year": 0
+  },
+  {
+    "code": "130200000",
+    "name": "唐山市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/唐山市",
+    "year": 0
+  },
+  {
+    "code": "130300000",
+    "name": "秦皇岛市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/秦皇岛市",
+    "year": 0
+  },
+  {
+    "code": "130400000",
+    "name": "邯郸市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/邯郸市",
+    "year": 0
+  },
+  {
+    "code": "130500000",
+    "name": "邢台市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/邢台市",
+    "year": 0
+  },
+  {
+    "code": "130600000",
+    "name": "保定市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/保定市",
+    "year": 0
+  },
+  {
+    "code": "130700000",
+    "name": "张家口市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/张家口市",
+    "year": 0
+  },
+  {
+    "code": "130800000",
+    "name": "承德市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/承德市",
+    "year": 0
+  },
+  {
+    "code": "130900000",
+    "name": "沧州市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/沧州市",
+    "year": 0
+  },
+  {
+    "code": "131000000",
+    "name": "廊坊市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/廊坊市",
+    "year": 0
+  },
+  {
+    "code": "131100000",
+    "name": "衡水市",
+    "parent_code": "130000",
+    "level": 2,
+    "name_path": "全国/河北省/衡水市",
+    "year": 0
+  },
+  {
+    "code": "140000000",
+    "name": "山西省",
+    "parent_code": "140000",
+    "level": 1,
+    "name_path": "全国/山西省",
+    "year": 0
+  },
+  {
+    "code": "140100000",
+    "name": "太原市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/太原市",
+    "year": 0
+  },
+  {
+    "code": "140200000",
+    "name": "大同市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/大同市",
+    "year": 0
+  },
+  {
+    "code": "140300000",
+    "name": "阳泉市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/阳泉市",
+    "year": 0
+  },
+  {
+    "code": "140400000",
+    "name": "长治市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/长治市",
+    "year": 0
+  },
+  {
+    "code": "140500000",
+    "name": "晋城市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/晋城市",
+    "year": 0
+  },
+  {
+    "code": "140600000",
+    "name": "朔州市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/朔州市",
+    "year": 0
+  },
+  {
+    "code": "140700000",
+    "name": "晋中市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/晋中市",
+    "year": 0
+  },
+  {
+    "code": "140800000",
+    "name": "运城市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/运城市",
+    "year": 0
+  },
+  {
+    "code": "140900000",
+    "name": "忻州市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/忻州市",
+    "year": 0
+  },
+  {
+    "code": "141000000",
+    "name": "临汾市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/临汾市",
+    "year": 0
+  },
+  {
+    "code": "141100000",
+    "name": "吕梁市",
+    "parent_code": "140000",
+    "level": 2,
+    "name_path": "全国/山西省/吕梁市",
+    "year": 0
+  },
+  {
+    "code": "150000000",
+    "name": "内蒙古自治区",
+    "parent_code": "150000",
+    "level": 1,
+    "name_path": "全国/内蒙古自治区",
+    "year": 0
+  },
+  {
+    "code": "150100000",
+    "name": "呼和浩特市",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/呼和浩特市",
+    "year": 0
+  },
+  {
+    "code": "150200000",
+    "name": "包头市",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/包头市",
+    "year": 0
+  },
+  {
+    "code": "150300000",
+    "name": "乌海市",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/乌海市",
+    "year": 0
+  },
+  {
+    "code": "150400000",
+    "name": "赤峰市",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/赤峰市",
+    "year": 0
+  },
+  {
+    "code": "150500000",
+    "name": "通辽市",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/通辽市",
+    "year": 0
+  },
+  {
+    "code": "150600000",
+    "name": "鄂尔多斯市",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/鄂尔多斯市",
+    "year": 0
+  },
+  {
+    "code": "150700000",
+    "name": "呼伦贝尔市",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/呼伦贝尔市",
+    "year": 0
+  },
+  {
+    "code": "150800000",
+    "name": "巴彦淖尔市",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/巴彦淖尔市",
+    "year": 0
+  },
+  {
+    "code": "150900000",
+    "name": "乌兰察布市",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/乌兰察布市",
+    "year": 0
+  },
+  {
+    "code": "152200000",
+    "name": "兴安盟",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/兴安盟",
+    "year": 0
+  },
+  {
+    "code": "152500000",
+    "name": "锡林郭勒盟",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/锡林郭勒盟",
+    "year": 0
+  },
+  {
+    "code": "152900000",
+    "name": "阿拉善盟",
+    "parent_code": "150000",
+    "level": 2,
+    "name_path": "全国/内蒙古自治区/阿拉善盟",
+    "year": 0
+  },
+  {
+    "code": "210000000",
+    "name": "辽宁省",
+    "parent_code": "210000",
+    "level": 1,
+    "name_path": "全国/辽宁省",
+    "year": 0
+  },
+  {
+    "code": "210100000",
+    "name": "沈阳市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/沈阳市",
+    "year": 0
+  },
+  {
+    "code": "210200000",
+    "name": "大连市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/大连市",
+    "year": 0
+  },
+  {
+    "code": "210300000",
+    "name": "鞍山市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/鞍山市",
+    "year": 0
+  },
+  {
+    "code": "210400000",
+    "name": "抚顺市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/抚顺市",
+    "year": 0
+  },
+  {
+    "code": "210500000",
+    "name": "本溪市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/本溪市",
+    "year": 0
+  },
+  {
+    "code": "210600000",
+    "name": "丹东市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/丹东市",
+    "year": 0
+  },
+  {
+    "code": "210700000",
+    "name": "锦州市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/锦州市",
+    "year": 0
+  },
+  {
+    "code": "210800000",
+    "name": "营口市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/营口市",
+    "year": 0
+  },
+  {
+    "code": "210900000",
+    "name": "阜新市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/阜新市",
+    "year": 0
+  },
+  {
+    "code": "211000000",
+    "name": "辽阳市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/辽阳市",
+    "year": 0
+  },
+  {
+    "code": "211100000",
+    "name": "盘锦市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/盘锦市",
+    "year": 0
+  },
+  {
+    "code": "211200000",
+    "name": "铁岭市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/铁岭市",
+    "year": 0
+  },
+  {
+    "code": "211300000",
+    "name": "朝阳市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/朝阳市",
+    "year": 0
+  },
+  {
+    "code": "211400000",
+    "name": "葫芦岛市",
+    "parent_code": "210000",
+    "level": 2,
+    "name_path": "全国/辽宁省/葫芦岛市",
+    "year": 0
+  },
+  {
+    "code": "220000000",
+    "name": "吉林省",
+    "parent_code": "220000",
+    "level": 1,
+    "name_path": "全国/吉林省",
+    "year": 0
+  },
+  {
+    "code": "220100000",
+    "name": "长春市",
+    "parent_code": "220000",
+    "level": 2,
+    "name_path": "全国/吉林省/长春市",
+    "year": 0
+  },
+  {
+    "code": "220200000",
+    "name": "吉林市",
+    "parent_code": "220000",
+    "level": 2,
+    "name_path": "全国/吉林省/吉林市",
+    "year": 0
+  },
+  {
+    "code": "220300000",
+    "name": "四平市",
+    "parent_code": "220000",
+    "level": 2,
+    "name_path": "全国/吉林省/四平市",
+    "year": 0
+  },
+  {
+    "code": "220400000",
+    "name": "辽源市",
+    "parent_code": "220000",
+    "level": 2,
+    "name_path": "全国/吉林省/辽源市",
+    "year": 0
+  },
+  {
+    "code": "220500000",
+    "name": "通化市",
+    "parent_code": "220000",
+    "level": 2,
+    "name_path": "全国/吉林省/通化市",
+    "year": 0
+  },
+  {
+    "code": "220600000",
+    "name": "白山市",
+    "parent_code": "220000",
+    "level": 2,
+    "name_path": "全国/吉林省/白山市",
+    "year": 0
+  },
+  {
+    "code": "220700000",
+    "name": "松原市",
+    "parent_code": "220000",
+    "level": 2,
+    "name_path": "全国/吉林省/松原市",
+    "year": 0
+  },
+  {
+    "code": "220800000",
+    "name": "白城市",
+    "parent_code": "220000",
+    "level": 2,
+    "name_path": "全国/吉林省/白城市",
+    "year": 0
+  },
+  {
+    "code": "222400000",
+    "name": "延边朝鲜族自治州",
+    "parent_code": "220000",
+    "level": 2,
+    "name_path": "全国/吉林省/延边朝鲜族自治州",
+    "year": 0
+  },
+  {
+    "code": "230000000",
+    "name": "黑龙江省",
+    "parent_code": "230000",
+    "level": 1,
+    "name_path": "全国/黑龙江省",
+    "year": 0
+  },
+  {
+    "code": "230100000",
+    "name": "哈尔滨市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/哈尔滨市",
+    "year": 0
+  },
+  {
+    "code": "230200000",
+    "name": "齐齐哈尔市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/齐齐哈尔市",
+    "year": 0
+  },
+  {
+    "code": "230300000",
+    "name": "鸡西市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/鸡西市",
+    "year": 0
+  },
+  {
+    "code": "230400000",
+    "name": "鹤岗市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/鹤岗市",
+    "year": 0
+  },
+  {
+    "code": "230500000",
+    "name": "双鸭山市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/双鸭山市",
+    "year": 0
+  },
+  {
+    "code": "230600000",
+    "name": "大庆市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/大庆市",
+    "year": 0
+  },
+  {
+    "code": "230700000",
+    "name": "伊春市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/伊春市",
+    "year": 0
+  },
+  {
+    "code": "230800000",
+    "name": "佳木斯市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/佳木斯市",
+    "year": 0
+  },
+  {
+    "code": "230900000",
+    "name": "七台河市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/七台河市",
+    "year": 0
+  },
+  {
+    "code": "231000000",
+    "name": "牡丹江市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/牡丹江市",
+    "year": 0
+  },
+  {
+    "code": "231100000",
+    "name": "黑河市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/黑河市",
+    "year": 0
+  },
+  {
+    "code": "231200000",
+    "name": "绥化市",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/绥化市",
+    "year": 0
+  },
+  {
+    "code": "232700000",
+    "name": "大兴安岭地区",
+    "parent_code": "230000",
+    "level": 2,
+    "name_path": "全国/黑龙江省/大兴安岭地区",
+    "year": 0
+  },
+  {
+    "code": "310000000",
+    "name": "上海市",
+    "parent_code": "310000",
+    "level": 1,
+    "name_path": "全国/上海市",
+    "year": 0
+  },
+  {
+    "code": "310101000",
+    "name": "黄浦区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/黄浦区",
+    "year": 0
+  },
+  {
+    "code": "310104000",
+    "name": "徐汇区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/徐汇区",
+    "year": 0
+  },
+  {
+    "code": "310105000",
+    "name": "长宁区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/长宁区",
+    "year": 0
+  },
+  {
+    "code": "310106000",
+    "name": "静安区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/静安区",
+    "year": 0
+  },
+  {
+    "code": "310107000",
+    "name": "普陀区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/普陀区",
+    "year": 0
+  },
+  {
+    "code": "310109000",
+    "name": "虹口区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/虹口区",
+    "year": 0
+  },
+  {
+    "code": "310110000",
+    "name": "杨浦区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/杨浦区",
+    "year": 0
+  },
+  {
+    "code": "310112000",
+    "name": "闵行区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/闵行区",
+    "year": 0
+  },
+  {
+    "code": "310113000",
+    "name": "宝山区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/宝山区",
+    "year": 0
+  },
+  {
+    "code": "310114000",
+    "name": "嘉定区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/嘉定区",
+    "year": 0
+  },
+  {
+    "code": "310115000",
+    "name": "浦东新区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/浦东新区",
+    "year": 0
+  },
+  {
+    "code": "310116000",
+    "name": "金山区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/金山区",
+    "year": 0
+  },
+  {
+    "code": "310117000",
+    "name": "松江区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/松江区",
+    "year": 0
+  },
+  {
+    "code": "310118000",
+    "name": "青浦区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/青浦区",
+    "year": 0
+  },
+  {
+    "code": "310120000",
+    "name": "奉贤区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/奉贤区",
+    "year": 0
+  },
+  {
+    "code": "310151000",
+    "name": "崇明区",
+    "parent_code": "310000",
+    "level": 3,
+    "name_path": "全国/上海市/崇明区",
+    "year": 0
+  },
+  {
+    "code": "330000000",
+    "name": "浙江省",
+    "parent_code": "330000",
+    "level": 1,
+    "name_path": "全国/浙江省",
+    "year": 0
+  },
+  {
+    "code": "330100000",
+    "name": "杭州市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/杭州市",
+    "year": 0
+  },
+  {
+    "code": "330200000",
+    "name": "宁波市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/宁波市",
+    "year": 0
+  },
+  {
+    "code": "330300000",
+    "name": "温州市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/温州市",
+    "year": 0
+  },
+  {
+    "code": "330400000",
+    "name": "嘉兴市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/嘉兴市",
+    "year": 0
+  },
+  {
+    "code": "330500000",
+    "name": "湖州市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/湖州市",
+    "year": 0
+  },
+  {
+    "code": "330600000",
+    "name": "绍兴市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/绍兴市",
+    "year": 0
+  },
+  {
+    "code": "330700000",
+    "name": "金华市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/金华市",
+    "year": 0
+  },
+  {
+    "code": "330800000",
+    "name": "衢州市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/衢州市",
+    "year": 0
+  },
+  {
+    "code": "330900000",
+    "name": "舟山市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/舟山市",
+    "year": 0
+  },
+  {
+    "code": "331000000",
+    "name": "台州市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/台州市",
+    "year": 0
+  },
+  {
+    "code": "331100000",
+    "name": "丽水市",
+    "parent_code": "330000",
+    "level": 2,
+    "name_path": "全国/浙江省/丽水市",
+    "year": 0
+  },
+  {
+    "code": "340000000",
+    "name": "安徽省",
+    "parent_code": "340000",
+    "level": 1,
+    "name_path": "全国/安徽省",
+    "year": 0
+  },
+  {
+    "code": "340100000",
+    "name": "合肥市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/合肥市",
+    "year": 0
+  },
+  {
+    "code": "340200000",
+    "name": "芜湖市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/芜湖市",
+    "year": 0
+  },
+  {
+    "code": "340300000",
+    "name": "蚌埠市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/蚌埠市",
+    "year": 0
+  },
+  {
+    "code": "340400000",
+    "name": "淮南市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/淮南市",
+    "year": 0
+  },
+  {
+    "code": "340500000",
+    "name": "马鞍山市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/马鞍山市",
+    "year": 0
+  },
+  {
+    "code": "340600000",
+    "name": "淮北市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/淮北市",
+    "year": 0
+  },
+  {
+    "code": "340700000",
+    "name": "铜陵市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/铜陵市",
+    "year": 0
+  },
+  {
+    "code": "340800000",
+    "name": "安庆市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/安庆市",
+    "year": 0
+  },
+  {
+    "code": "341000000",
+    "name": "黄山市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/黄山市",
+    "year": 0
+  },
+  {
+    "code": "341100000",
+    "name": "滁州市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/滁州市",
+    "year": 0
+  },
+  {
+    "code": "341200000",
+    "name": "阜阳市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/阜阳市",
+    "year": 0
+  },
+  {
+    "code": "341300000",
+    "name": "宿州市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/宿州市",
+    "year": 0
+  },
+  {
+    "code": "341500000",
+    "name": "六安市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/六安市",
+    "year": 0
+  },
+  {
+    "code": "341600000",
+    "name": "亳州市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/亳州市",
+    "year": 0
+  },
+  {
+    "code": "341700000",
+    "name": "池州市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/池州市",
+    "year": 0
+  },
+  {
+    "code": "341800000",
+    "name": "宣城市",
+    "parent_code": "340000",
+    "level": 2,
+    "name_path": "全国/安徽省/宣城市",
+    "year": 0
+  },
+  {
+    "code": "350000000",
+    "name": "福建省",
+    "parent_code": "350000",
+    "level": 1,
+    "name_path": "全国/福建省",
+    "year": 0
+  },
+  {
+    "code": "350100000",
+    "name": "福州市",
+    "parent_code": "350000",
+    "level": 2,
+    "name_path": "全国/福建省/福州市",
+    "year": 0
+  },
+  {
+    "code": "350200000",
+    "name": "厦门市",
+    "parent_code": "350000",
+    "level": 2,
+    "name_path": "全国/福建省/厦门市",
+    "year": 0
+  },
+  {
+    "code": "350300000",
+    "name": "莆田市",
+    "parent_code": "350000",
+    "level": 2,
+    "name_path": "全国/福建省/莆田市",
+    "year": 0
+  },
+  {
+    "code": "350400000",
+    "name": "三明市",
+    "parent_code": "350000",
+    "level": 2,
+    "name_path": "全国/福建省/三明市",
+    "year": 0
+  },
+  {
+    "code": "350500000",
+    "name": "泉州市",
+    "parent_code": "350000",
+    "level": 2,
+    "name_path": "全国/福建省/泉州市",
+    "year": 0
+  },
+  {
+    "code": "350600000",
+    "name": "漳州市",
+    "parent_code": "350000",
+    "level": 2,
+    "name_path": "全国/福建省/漳州市",
+    "year": 0
+  },
+  {
+    "code": "350700000",
+    "name": "南平市",
+    "parent_code": "350000",
+    "level": 2,
+    "name_path": "全国/福建省/南平市",
+    "year": 0
+  },
+  {
+    "code": "350800000",
+    "name": "龙岩市",
+    "parent_code": "350000",
+    "level": 2,
+    "name_path": "全国/福建省/龙岩市",
+    "year": 0
+  },
+  {
+    "code": "350900000",
+    "name": "宁德市",
+    "parent_code": "350000",
+    "level": 2,
+    "name_path": "全国/福建省/宁德市",
+    "year": 0
+  },
+  {
+    "code": "360000000",
+    "name": "江西省",
+    "parent_code": "360000",
+    "level": 1,
+    "name_path": "全国/江西省",
+    "year": 0
+  },
+  {
+    "code": "360100000",
+    "name": "南昌市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/南昌市",
+    "year": 0
+  },
+  {
+    "code": "360200000",
+    "name": "景德镇市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/景德镇市",
+    "year": 0
+  },
+  {
+    "code": "360300000",
+    "name": "萍乡市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/萍乡市",
+    "year": 0
+  },
+  {
+    "code": "360400000",
+    "name": "九江市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/九江市",
+    "year": 0
+  },
+  {
+    "code": "360500000",
+    "name": "新余市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/新余市",
+    "year": 0
+  },
+  {
+    "code": "360600000",
+    "name": "鹰潭市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/鹰潭市",
+    "year": 0
+  },
+  {
+    "code": "360700000",
+    "name": "赣州市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/赣州市",
+    "year": 0
+  },
+  {
+    "code": "360800000",
+    "name": "吉安市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/吉安市",
+    "year": 0
+  },
+  {
+    "code": "360900000",
+    "name": "宜春市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/宜春市",
+    "year": 0
+  },
+  {
+    "code": "361000000",
+    "name": "抚州市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/抚州市",
+    "year": 0
+  },
+  {
+    "code": "361100000",
+    "name": "上饶市",
+    "parent_code": "360000",
+    "level": 2,
+    "name_path": "全国/江西省/上饶市",
+    "year": 0
+  },
+  {
+    "code": "370000000",
+    "name": "山东省",
+    "parent_code": "370000",
+    "level": 1,
+    "name_path": "全国/山东省",
+    "year": 0
+  },
+  {
+    "code": "370100000",
+    "name": "济南市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/济南市",
+    "year": 0
+  },
+  {
+    "code": "370200000",
+    "name": "青岛市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/青岛市",
+    "year": 0
+  },
+  {
+    "code": "370300000",
+    "name": "淄博市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/淄博市",
+    "year": 0
+  },
+  {
+    "code": "370400000",
+    "name": "枣庄市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/枣庄市",
+    "year": 0
+  },
+  {
+    "code": "370500000",
+    "name": "东营市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/东营市",
+    "year": 0
+  },
+  {
+    "code": "370600000",
+    "name": "烟台市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/烟台市",
+    "year": 0
+  },
+  {
+    "code": "370700000",
+    "name": "潍坊市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/潍坊市",
+    "year": 0
+  },
+  {
+    "code": "370800000",
+    "name": "济宁市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/济宁市",
+    "year": 0
+  },
+  {
+    "code": "370900000",
+    "name": "泰安市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/泰安市",
+    "year": 0
+  },
+  {
+    "code": "371000000",
+    "name": "威海市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/威海市",
+    "year": 0
+  },
+  {
+    "code": "371100000",
+    "name": "日照市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/日照市",
+    "year": 0
+  },
+  {
+    "code": "371300000",
+    "name": "临沂市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/临沂市",
+    "year": 0
+  },
+  {
+    "code": "371400000",
+    "name": "德州市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/德州市",
+    "year": 0
+  },
+  {
+    "code": "371500000",
+    "name": "聊城市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/聊城市",
+    "year": 0
+  },
+  {
+    "code": "371600000",
+    "name": "滨州市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/滨州市",
+    "year": 0
+  },
+  {
+    "code": "371700000",
+    "name": "菏泽市",
+    "parent_code": "370000",
+    "level": 2,
+    "name_path": "全国/山东省/菏泽市",
+    "year": 0
+  },
+  {
+    "code": "410000000",
+    "name": "河南省",
+    "parent_code": "410000",
+    "level": 1,
+    "name_path": "全国/河南省",
+    "year": 0
+  },
+  {
+    "code": "410100000",
+    "name": "郑州市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/郑州市",
+    "year": 0
+  },
+  {
+    "code": "410200000",
+    "name": "开封市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/开封市",
+    "year": 0
+  },
+  {
+    "code": "410300000",
+    "name": "洛阳市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/洛阳市",
+    "year": 0
+  },
+  {
+    "code": "410400000",
+    "name": "平顶山市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/平顶山市",
+    "year": 0
+  },
+  {
+    "code": "410500000",
+    "name": "安阳市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/安阳市",
+    "year": 0
+  },
+  {
+    "code": "410600000",
+    "name": "鹤壁市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/鹤壁市",
+    "year": 0
+  },
+  {
+    "code": "410700000",
+    "name": "新乡市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/新乡市",
+    "year": 0
+  },
+  {
+    "code": "410800000",
+    "name": "焦作市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/焦作市",
+    "year": 0
+  },
+  {
+    "code": "410900000",
+    "name": "濮阳市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/濮阳市",
+    "year": 0
+  },
+  {
+    "code": "411000000",
+    "name": "许昌市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/许昌市",
+    "year": 0
+  },
+  {
+    "code": "411100000",
+    "name": "漯河市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/漯河市",
+    "year": 0
+  },
+  {
+    "code": "411200000",
+    "name": "三门峡市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/三门峡市",
+    "year": 0
+  },
+  {
+    "code": "411300000",
+    "name": "南阳市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/南阳市",
+    "year": 0
+  },
+  {
+    "code": "411400000",
+    "name": "商丘市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/商丘市",
+    "year": 0
+  },
+  {
+    "code": "411500000",
+    "name": "信阳市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/信阳市",
+    "year": 0
+  },
+  {
+    "code": "411600000",
+    "name": "周口市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/周口市",
+    "year": 0
+  },
+  {
+    "code": "411700000",
+    "name": "驻马店市",
+    "parent_code": "410000",
+    "level": 2,
+    "name_path": "全国/河南省/驻马店市",
+    "year": 0
+  },
+  {
+    "code": "419001000",
+    "name": "济源市",
+    "parent_code": "410000",
+    "level": 3,
+    "name_path": "全国/河南省/济源市",
+    "year": 0
+  },
+  {
+    "code": "420000000",
+    "name": "湖北省",
+    "parent_code": "420000",
+    "level": 1,
+    "name_path": "全国/湖北省",
+    "year": 0
+  },
+  {
+    "code": "420100000",
+    "name": "武汉市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/武汉市",
+    "year": 0
+  },
+  {
+    "code": "420200000",
+    "name": "黄石市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/黄石市",
+    "year": 0
+  },
+  {
+    "code": "420300000",
+    "name": "十堰市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/十堰市",
+    "year": 0
+  },
+  {
+    "code": "420500000",
+    "name": "宜昌市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/宜昌市",
+    "year": 0
+  },
+  {
+    "code": "420600000",
+    "name": "襄阳市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/襄阳市",
+    "year": 0
+  },
+  {
+    "code": "420700000",
+    "name": "鄂州市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/鄂州市",
+    "year": 0
+  },
+  {
+    "code": "420800000",
+    "name": "荆门市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/荆门市",
+    "year": 0
+  },
+  {
+    "code": "420900000",
+    "name": "孝感市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/孝感市",
+    "year": 0
+  },
+  {
+    "code": "421000000",
+    "name": "荆州市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/荆州市",
+    "year": 0
+  },
+  {
+    "code": "421100000",
+    "name": "黄冈市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/黄冈市",
+    "year": 0
+  },
+  {
+    "code": "421200000",
+    "name": "咸宁市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/咸宁市",
+    "year": 0
+  },
+  {
+    "code": "421300000",
+    "name": "随州市",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/随州市",
+    "year": 0
+  },
+  {
+    "code": "422800000",
+    "name": "恩施土家族苗族自治州",
+    "parent_code": "420000",
+    "level": 2,
+    "name_path": "全国/湖北省/恩施土家族苗族自治州",
+    "year": 0
+  },
+  {
+    "code": "429004000",
+    "name": "仙桃市",
+    "parent_code": "420000",
+    "level": 3,
+    "name_path": "全国/湖北省/仙桃市",
+    "year": 0
+  },
+  {
+    "code": "429005000",
+    "name": "潜江市",
+    "parent_code": "420000",
+    "level": 3,
+    "name_path": "全国/湖北省/潜江市",
+    "year": 0
+  },
+  {
+    "code": "429006000",
+    "name": "天门市",
+    "parent_code": "420000",
+    "level": 3,
+    "name_path": "全国/湖北省/天门市",
+    "year": 0
+  },
+  {
+    "code": "429021000",
+    "name": "神农架林区",
+    "parent_code": "420000",
+    "level": 3,
+    "name_path": "全国/湖北省/神农架林区",
+    "year": 0
+  },
+  {
+    "code": "430000000",
+    "name": "湖南省",
+    "parent_code": "430000",
+    "level": 1,
+    "name_path": "全国/湖南省",
+    "year": 0
+  },
+  {
+    "code": "430100000",
+    "name": "长沙市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/长沙市",
+    "year": 0
+  },
+  {
+    "code": "430200000",
+    "name": "株洲市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/株洲市",
+    "year": 0
+  },
+  {
+    "code": "430300000",
+    "name": "湘潭市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/湘潭市",
+    "year": 0
+  },
+  {
+    "code": "430400000",
+    "name": "衡阳市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/衡阳市",
+    "year": 0
+  },
+  {
+    "code": "430500000",
+    "name": "邵阳市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/邵阳市",
+    "year": 0
+  },
+  {
+    "code": "430600000",
+    "name": "岳阳市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/岳阳市",
+    "year": 0
+  },
+  {
+    "code": "430700000",
+    "name": "常德市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/常德市",
+    "year": 0
+  },
+  {
+    "code": "430800000",
+    "name": "张家界市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/张家界市",
+    "year": 0
+  },
+  {
+    "code": "430900000",
+    "name": "益阳市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/益阳市",
+    "year": 0
+  },
+  {
+    "code": "431000000",
+    "name": "郴州市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/郴州市",
+    "year": 0
+  },
+  {
+    "code": "431100000",
+    "name": "永州市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/永州市",
+    "year": 0
+  },
+  {
+    "code": "431200000",
+    "name": "怀化市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/怀化市",
+    "year": 0
+  },
+  {
+    "code": "431300000",
+    "name": "娄底市",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/娄底市",
+    "year": 0
+  },
+  {
+    "code": "433100000",
+    "name": "湘西土家族苗族自治州",
+    "parent_code": "430000",
+    "level": 2,
+    "name_path": "全国/湖南省/湘西土家族苗族自治州",
+    "year": 0
+  },
+  {
+    "code": "440000000",
+    "name": "广东省",
+    "parent_code": "440000",
+    "level": 1,
+    "name_path": "全国/广东省",
+    "year": 0
+  },
+  {
+    "code": "440100000",
+    "name": "广州市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/广州市",
+    "year": 0
+  },
+  {
+    "code": "440200000",
+    "name": "韶关市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/韶关市",
+    "year": 0
+  },
+  {
+    "code": "440300000",
+    "name": "深圳市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/深圳市",
+    "year": 0
+  },
+  {
+    "code": "440400000",
+    "name": "珠海市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/珠海市",
+    "year": 0
+  },
+  {
+    "code": "440500000",
+    "name": "汕头市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/汕头市",
+    "year": 0
+  },
+  {
+    "code": "440600000",
+    "name": "佛山市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/佛山市",
+    "year": 0
+  },
+  {
+    "code": "440700000",
+    "name": "江门市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/江门市",
+    "year": 0
+  },
+  {
+    "code": "440800000",
+    "name": "湛江市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/湛江市",
+    "year": 0
+  },
+  {
+    "code": "440900000",
+    "name": "茂名市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/茂名市",
+    "year": 0
+  },
+  {
+    "code": "441200000",
+    "name": "肇庆市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/肇庆市",
+    "year": 0
+  },
+  {
+    "code": "441300000",
+    "name": "惠州市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/惠州市",
+    "year": 0
+  },
+  {
+    "code": "441400000",
+    "name": "梅州市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/梅州市",
+    "year": 0
+  },
+  {
+    "code": "441500000",
+    "name": "汕尾市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/汕尾市",
+    "year": 0
+  },
+  {
+    "code": "441600000",
+    "name": "河源市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/河源市",
+    "year": 0
+  },
+  {
+    "code": "441700000",
+    "name": "阳江市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/阳江市",
+    "year": 0
+  },
+  {
+    "code": "441800000",
+    "name": "清远市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/清远市",
+    "year": 0
+  },
+  {
+    "code": "441900000",
+    "name": "东莞市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/东莞市",
+    "year": 0
+  },
+  {
+    "code": "442000000",
+    "name": "中山市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/中山市",
+    "year": 0
+  },
+  {
+    "code": "445100000",
+    "name": "潮州市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/潮州市",
+    "year": 0
+  },
+  {
+    "code": "445200000",
+    "name": "揭阳市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/揭阳市",
+    "year": 0
+  },
+  {
+    "code": "445300000",
+    "name": "云浮市",
+    "parent_code": "440000",
+    "level": 2,
+    "name_path": "全国/广东省/云浮市",
+    "year": 0
+  },
+  {
+    "code": "460000000",
+    "name": "海南省",
+    "parent_code": "460000",
+    "level": 1,
+    "name_path": "全国/海南省",
+    "year": 0
+  },
+  {
+    "code": "460100000",
+    "name": "海口市",
+    "parent_code": "460000",
+    "level": 2,
+    "name_path": "全国/海南省/海口市",
+    "year": 0
+  },
+  {
+    "code": "460200000",
+    "name": "三亚市",
+    "parent_code": "460000",
+    "level": 2,
+    "name_path": "全国/海南省/三亚市",
+    "year": 0
+  },
+  {
+    "code": "460300000",
+    "name": "三沙市",
+    "parent_code": "460000",
+    "level": 2,
+    "name_path": "全国/海南省/三沙市",
+    "year": 0
+  },
+  {
+    "code": "460400000",
+    "name": "儋州市",
+    "parent_code": "460000",
+    "level": 2,
+    "name_path": "全国/海南省/儋州市",
+    "year": 0
+  },
+  {
+    "code": "469001000",
+    "name": "五指山市",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/五指山市",
+    "year": 0
+  },
+  {
+    "code": "469002000",
+    "name": "琼海市",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/琼海市",
+    "year": 0
+  },
+  {
+    "code": "469005000",
+    "name": "文昌市",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/文昌市",
+    "year": 0
+  },
+  {
+    "code": "469006000",
+    "name": "万宁市",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/万宁市",
+    "year": 0
+  },
+  {
+    "code": "469007000",
+    "name": "东方市",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/东方市",
+    "year": 0
+  },
+  {
+    "code": "469021000",
+    "name": "定安县",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/定安县",
+    "year": 0
+  },
+  {
+    "code": "469022000",
+    "name": "屯昌县",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/屯昌县",
+    "year": 0
+  },
+  {
+    "code": "469023000",
+    "name": "澄迈县",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/澄迈县",
+    "year": 0
+  },
+  {
+    "code": "469024000",
+    "name": "临高县",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/临高县",
+    "year": 0
+  },
+  {
+    "code": "469025000",
+    "name": "白沙黎族自治县",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/白沙黎族自治县",
+    "year": 0
+  },
+  {
+    "code": "469026000",
+    "name": "昌江黎族自治县",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/昌江黎族自治县",
+    "year": 0
+  },
+  {
+    "code": "469027000",
+    "name": "乐东黎族自治县",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/乐东黎族自治县",
+    "year": 0
+  },
+  {
+    "code": "469028000",
+    "name": "陵水黎族自治县",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/陵水黎族自治县",
+    "year": 0
+  },
+  {
+    "code": "469029000",
+    "name": "保亭黎族苗族自治县",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/保亭黎族苗族自治县",
+    "year": 0
+  },
+  {
+    "code": "469030000",
+    "name": "琼中黎族苗族自治县",
+    "parent_code": "460000",
+    "level": 3,
+    "name_path": "全国/海南省/琼中黎族苗族自治县",
+    "year": 0
+  },
+  {
+    "code": "500000000",
+    "name": "重庆市",
+    "parent_code": "500000",
+    "level": 1,
+    "name_path": "全国/重庆市",
+    "year": 0
+  },
+  {
+    "code": "500101000",
+    "name": "万州区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/万州区",
+    "year": 0
+  },
+  {
+    "code": "500102000",
+    "name": "涪陵区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/涪陵区",
+    "year": 0
+  },
+  {
+    "code": "500103000",
+    "name": "渝中区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/渝中区",
+    "year": 0
+  },
+  {
+    "code": "500104000",
+    "name": "大渡口区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/大渡口区",
+    "year": 0
+  },
+  {
+    "code": "500106000",
+    "name": "沙坪坝区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/沙坪坝区",
+    "year": 0
+  },
+  {
+    "code": "500107000",
+    "name": "九龙坡区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/九龙坡区",
+    "year": 0
+  },
+  {
+    "code": "500108000",
+    "name": "南岸区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/南岸区",
+    "year": 0
+  },
+  {
+    "code": "500109000",
+    "name": "北碚区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/北碚区",
+    "year": 0
+  },
+  {
+    "code": "500110000",
+    "name": "綦江区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/綦江区",
+    "year": 0
+  },
+  {
+    "code": "500111000",
+    "name": "大足区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/大足区",
+    "year": 0
+  },
+  {
+    "code": "500113000",
+    "name": "巴南区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/巴南区",
+    "year": 0
+  },
+  {
+    "code": "500114000",
+    "name": "黔江区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/黔江区",
+    "year": 0
+  },
+  {
+    "code": "500115000",
+    "name": "长寿区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/长寿区",
+    "year": 0
+  },
+  {
+    "code": "500116000",
+    "name": "江津区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/江津区",
+    "year": 0
+  },
+  {
+    "code": "500117000",
+    "name": "合川区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/合川区",
+    "year": 0
+  },
+  {
+    "code": "500118000",
+    "name": "永川区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/永川区",
+    "year": 0
+  },
+  {
+    "code": "500119000",
+    "name": "南川区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/南川区",
+    "year": 0
+  },
+  {
+    "code": "500120000",
+    "name": "璧山区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/璧山区",
+    "year": 0
+  },
+  {
+    "code": "500151000",
+    "name": "铜梁区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/铜梁区",
+    "year": 0
+  },
+  {
+    "code": "500152000",
+    "name": "潼南区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/潼南区",
+    "year": 0
+  },
+  {
+    "code": "500153000",
+    "name": "荣昌区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/荣昌区",
+    "year": 0
+  },
+  {
+    "code": "500154000",
+    "name": "开州区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/开州区",
+    "year": 0
+  },
+  {
+    "code": "500155000",
+    "name": "梁平区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/梁平区",
+    "year": 0
+  },
+  {
+    "code": "500156000",
+    "name": "武隆区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/武隆区",
+    "year": 0
+  },
+  {
+    "code": "500157000",
+    "name": "两江新区",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/两江新区",
+    "year": 0
+  },
+  {
+    "code": "500229000",
+    "name": "城口县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/城口县",
+    "year": 0
+  },
+  {
+    "code": "500230000",
+    "name": "丰都县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/丰都县",
+    "year": 0
+  },
+  {
+    "code": "500231000",
+    "name": "垫江县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/垫江县",
+    "year": 0
+  },
+  {
+    "code": "500233000",
+    "name": "忠县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/忠县",
+    "year": 0
+  },
+  {
+    "code": "500235000",
+    "name": "云阳县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/云阳县",
+    "year": 0
+  },
+  {
+    "code": "500236000",
+    "name": "奉节县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/奉节县",
+    "year": 0
+  },
+  {
+    "code": "500237000",
+    "name": "巫山县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/巫山县",
+    "year": 0
+  },
+  {
+    "code": "500238000",
+    "name": "巫溪县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/巫溪县",
+    "year": 0
+  },
+  {
+    "code": "500240000",
+    "name": "石柱土家族自治县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/石柱土家族自治县",
+    "year": 0
+  },
+  {
+    "code": "500241000",
+    "name": "秀山土家族苗族自治县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/秀山土家族苗族自治县",
+    "year": 0
+  },
+  {
+    "code": "500242000",
+    "name": "酉阳土家族苗族自治县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/酉阳土家族苗族自治县",
+    "year": 0
+  },
+  {
+    "code": "500243000",
+    "name": "彭水苗族土家族自治县",
+    "parent_code": "500000",
+    "level": 3,
+    "name_path": "全国/重庆市/彭水苗族土家族自治县",
+    "year": 0
+  },
+  {
+    "code": "510000000",
+    "name": "四川省",
+    "parent_code": "510000",
+    "level": 1,
+    "name_path": "全国/四川省",
+    "year": 0
+  },
+  {
+    "code": "510100000",
+    "name": "成都市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/成都市",
+    "year": 0
+  },
+  {
+    "code": "510300000",
+    "name": "自贡市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/自贡市",
+    "year": 0
+  },
+  {
+    "code": "510400000",
+    "name": "攀枝花市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/攀枝花市",
+    "year": 0
+  },
+  {
+    "code": "510500000",
+    "name": "泸州市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/泸州市",
+    "year": 0
+  },
+  {
+    "code": "510600000",
+    "name": "德阳市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/德阳市",
+    "year": 0
+  },
+  {
+    "code": "510700000",
+    "name": "绵阳市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/绵阳市",
+    "year": 0
+  },
+  {
+    "code": "510800000",
+    "name": "广元市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/广元市",
+    "year": 0
+  },
+  {
+    "code": "510900000",
+    "name": "遂宁市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/遂宁市",
+    "year": 0
+  },
+  {
+    "code": "511000000",
+    "name": "内江市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/内江市",
+    "year": 0
+  },
+  {
+    "code": "511100000",
+    "name": "乐山市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/乐山市",
+    "year": 0
+  },
+  {
+    "code": "511300000",
+    "name": "南充市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/南充市",
+    "year": 0
+  },
+  {
+    "code": "511400000",
+    "name": "眉山市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/眉山市",
+    "year": 0
+  },
+  {
+    "code": "511500000",
+    "name": "宜宾市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/宜宾市",
+    "year": 0
+  },
+  {
+    "code": "511600000",
+    "name": "广安市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/广安市",
+    "year": 0
+  },
+  {
+    "code": "511700000",
+    "name": "达州市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/达州市",
+    "year": 0
+  },
+  {
+    "code": "511800000",
+    "name": "雅安市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/雅安市",
+    "year": 0
+  },
+  {
+    "code": "511900000",
+    "name": "巴中市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/巴中市",
+    "year": 0
+  },
+  {
+    "code": "512000000",
+    "name": "资阳市",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/资阳市",
+    "year": 0
+  },
+  {
+    "code": "513200000",
+    "name": "阿坝藏族羌族自治州",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/阿坝藏族羌族自治州",
+    "year": 0
+  },
+  {
+    "code": "513300000",
+    "name": "甘孜藏族自治州",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/甘孜藏族自治州",
+    "year": 0
+  },
+  {
+    "code": "513400000",
+    "name": "凉山彝族自治州",
+    "parent_code": "510000",
+    "level": 2,
+    "name_path": "全国/四川省/凉山彝族自治州",
+    "year": 0
+  },
+  {
+    "code": "520000000",
+    "name": "贵州省",
+    "parent_code": "520000",
+    "level": 1,
+    "name_path": "全国/贵州省",
+    "year": 0
+  },
+  {
+    "code": "520100000",
+    "name": "贵阳市",
+    "parent_code": "520000",
+    "level": 2,
+    "name_path": "全国/贵州省/贵阳市",
+    "year": 0
+  },
+  {
+    "code": "520200000",
+    "name": "六盘水市",
+    "parent_code": "520000",
+    "level": 2,
+    "name_path": "全国/贵州省/六盘水市",
+    "year": 0
+  },
+  {
+    "code": "520300000",
+    "name": "遵义市",
+    "parent_code": "520000",
+    "level": 2,
+    "name_path": "全国/贵州省/遵义市",
+    "year": 0
+  },
+  {
+    "code": "520400000",
+    "name": "安顺市",
+    "parent_code": "520000",
+    "level": 2,
+    "name_path": "全国/贵州省/安顺市",
+    "year": 0
+  },
+  {
+    "code": "520500000",
+    "name": "毕节市",
+    "parent_code": "520000",
+    "level": 2,
+    "name_path": "全国/贵州省/毕节市",
+    "year": 0
+  },
+  {
+    "code": "520600000",
+    "name": "铜仁市",
+    "parent_code": "520000",
+    "level": 2,
+    "name_path": "全国/贵州省/铜仁市",
+    "year": 0
+  },
+  {
+    "code": "522300000",
+    "name": "黔西南布依族苗族自治州",
+    "parent_code": "520000",
+    "level": 2,
+    "name_path": "全国/贵州省/黔西南布依族苗族自治州",
+    "year": 0
+  },
+  {
+    "code": "522600000",
+    "name": "黔东南苗族侗族自治州",
+    "parent_code": "520000",
+    "level": 2,
+    "name_path": "全国/贵州省/黔东南苗族侗族自治州",
+    "year": 0
+  },
+  {
+    "code": "522700000",
+    "name": "黔南布依族苗族自治州",
+    "parent_code": "520000",
+    "level": 2,
+    "name_path": "全国/贵州省/黔南布依族苗族自治州",
+    "year": 0
+  },
+  {
+    "code": "530000000",
+    "name": "云南省",
+    "parent_code": "530000",
+    "level": 1,
+    "name_path": "全国/云南省",
+    "year": 0
+  },
+  {
+    "code": "530100000",
+    "name": "昆明市",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/昆明市",
+    "year": 0
+  },
+  {
+    "code": "530300000",
+    "name": "曲靖市",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/曲靖市",
+    "year": 0
+  },
+  {
+    "code": "530400000",
+    "name": "玉溪市",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/玉溪市",
+    "year": 0
+  },
+  {
+    "code": "530500000",
+    "name": "保山市",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/保山市",
+    "year": 0
+  },
+  {
+    "code": "530600000",
+    "name": "昭通市",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/昭通市",
+    "year": 0
+  },
+  {
+    "code": "530700000",
+    "name": "丽江市",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/丽江市",
+    "year": 0
+  },
+  {
+    "code": "530800000",
+    "name": "普洱市",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/普洱市",
+    "year": 0
+  },
+  {
+    "code": "530900000",
+    "name": "临沧市",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/临沧市",
+    "year": 0
+  },
+  {
+    "code": "532300000",
+    "name": "楚雄彝族自治州",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/楚雄彝族自治州",
+    "year": 0
+  },
+  {
+    "code": "532500000",
+    "name": "红河哈尼族彝族自治州",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/红河哈尼族彝族自治州",
+    "year": 0
+  },
+  {
+    "code": "532600000",
+    "name": "文山壮族苗族自治州",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/文山壮族苗族自治州",
+    "year": 0
+  },
+  {
+    "code": "532800000",
+    "name": "西双版纳傣族自治州",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/西双版纳傣族自治州",
+    "year": 0
+  },
+  {
+    "code": "532900000",
+    "name": "大理白族自治州",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/大理白族自治州",
+    "year": 0
+  },
+  {
+    "code": "533100000",
+    "name": "德宏傣族景颇族自治州",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/德宏傣族景颇族自治州",
+    "year": 0
+  },
+  {
+    "code": "533300000",
+    "name": "怒江傈僳族自治州",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/怒江傈僳族自治州",
+    "year": 0
+  },
+  {
+    "code": "533400000",
+    "name": "迪庆藏族自治州",
+    "parent_code": "530000",
+    "level": 2,
+    "name_path": "全国/云南省/迪庆藏族自治州",
+    "year": 0
+  },
+  {
+    "code": "540000000",
+    "name": "西藏自治区",
+    "parent_code": "540000",
+    "level": 1,
+    "name_path": "全国/西藏自治区",
+    "year": 0
+  },
+  {
+    "code": "540100000",
+    "name": "拉萨市",
+    "parent_code": "540000",
+    "level": 2,
+    "name_path": "全国/西藏自治区/拉萨市",
+    "year": 0
+  },
+  {
+    "code": "540200000",
+    "name": "日喀则市",
+    "parent_code": "540000",
+    "level": 2,
+    "name_path": "全国/西藏自治区/日喀则市",
+    "year": 0
+  },
+  {
+    "code": "540300000",
+    "name": "昌都市",
+    "parent_code": "540000",
+    "level": 2,
+    "name_path": "全国/西藏自治区/昌都市",
+    "year": 0
+  },
+  {
+    "code": "540400000",
+    "name": "林芝市",
+    "parent_code": "540000",
+    "level": 2,
+    "name_path": "全国/西藏自治区/林芝市",
+    "year": 0
+  },
+  {
+    "code": "540500000",
+    "name": "山南市",
+    "parent_code": "540000",
+    "level": 2,
+    "name_path": "全国/西藏自治区/山南市",
+    "year": 0
+  },
+  {
+    "code": "540600000",
+    "name": "那曲市",
+    "parent_code": "540000",
+    "level": 2,
+    "name_path": "全国/西藏自治区/那曲市",
+    "year": 0
+  },
+  {
+    "code": "542500000",
+    "name": "阿里地区",
+    "parent_code": "540000",
+    "level": 2,
+    "name_path": "全国/西藏自治区/阿里地区",
+    "year": 0
+  },
+  {
+    "code": "610000000",
+    "name": "陕西省",
+    "parent_code": "610000",
+    "level": 1,
+    "name_path": "全国/陕西省",
+    "year": 0
+  },
+  {
+    "code": "610100000",
+    "name": "西安市",
+    "parent_code": "610000",
+    "level": 2,
+    "name_path": "全国/陕西省/西安市",
+    "year": 0
+  },
+  {
+    "code": "610200000",
+    "name": "铜川市",
+    "parent_code": "610000",
+    "level": 2,
+    "name_path": "全国/陕西省/铜川市",
+    "year": 0
+  },
+  {
+    "code": "610300000",
+    "name": "宝鸡市",
+    "parent_code": "610000",
+    "level": 2,
+    "name_path": "全国/陕西省/宝鸡市",
+    "year": 0
+  },
+  {
+    "code": "610400000",
+    "name": "咸阳市",
+    "parent_code": "610000",
+    "level": 2,
+    "name_path": "全国/陕西省/咸阳市",
+    "year": 0
+  },
+  {
+    "code": "610500000",
+    "name": "渭南市",
+    "parent_code": "610000",
+    "level": 2,
+    "name_path": "全国/陕西省/渭南市",
+    "year": 0
+  },
+  {
+    "code": "610600000",
+    "name": "延安市",
+    "parent_code": "610000",
+    "level": 2,
+    "name_path": "全国/陕西省/延安市",
+    "year": 0
+  },
+  {
+    "code": "610700000",
+    "name": "汉中市",
+    "parent_code": "610000",
+    "level": 2,
+    "name_path": "全国/陕西省/汉中市",
+    "year": 0
+  },
+  {
+    "code": "610800000",
+    "name": "榆林市",
+    "parent_code": "610000",
+    "level": 2,
+    "name_path": "全国/陕西省/榆林市",
+    "year": 0
+  },
+  {
+    "code": "610900000",
+    "name": "安康市",
+    "parent_code": "610000",
+    "level": 2,
+    "name_path": "全国/陕西省/安康市",
+    "year": 0
+  },
+  {
+    "code": "611000000",
+    "name": "商洛市",
+    "parent_code": "610000",
+    "level": 2,
+    "name_path": "全国/陕西省/商洛市",
+    "year": 0
+  },
+  {
+    "code": "620000000",
+    "name": "甘肃省",
+    "parent_code": "620000",
+    "level": 1,
+    "name_path": "全国/甘肃省",
+    "year": 0
+  },
+  {
+    "code": "620100000",
+    "name": "兰州市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/兰州市",
+    "year": 0
+  },
+  {
+    "code": "620200000",
+    "name": "嘉峪关市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/嘉峪关市",
+    "year": 0
+  },
+  {
+    "code": "620300000",
+    "name": "金昌市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/金昌市",
+    "year": 0
+  },
+  {
+    "code": "620400000",
+    "name": "白银市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/白银市",
+    "year": 0
+  },
+  {
+    "code": "620500000",
+    "name": "天水市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/天水市",
+    "year": 0
+  },
+  {
+    "code": "620600000",
+    "name": "武威市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/武威市",
+    "year": 0
+  },
+  {
+    "code": "620700000",
+    "name": "张掖市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/张掖市",
+    "year": 0
+  },
+  {
+    "code": "620800000",
+    "name": "平凉市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/平凉市",
+    "year": 0
+  },
+  {
+    "code": "620900000",
+    "name": "酒泉市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/酒泉市",
+    "year": 0
+  },
+  {
+    "code": "621000000",
+    "name": "庆阳市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/庆阳市",
+    "year": 0
+  },
+  {
+    "code": "621100000",
+    "name": "定西市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/定西市",
+    "year": 0
+  },
+  {
+    "code": "621200000",
+    "name": "陇南市",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/陇南市",
+    "year": 0
+  },
+  {
+    "code": "622900000",
+    "name": "临夏回族自治州",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/临夏回族自治州",
+    "year": 0
+  },
+  {
+    "code": "623000000",
+    "name": "甘南藏族自治州",
+    "parent_code": "620000",
+    "level": 2,
+    "name_path": "全国/甘肃省/甘南藏族自治州",
+    "year": 0
+  },
+  {
+    "code": "630000000",
+    "name": "青海省",
+    "parent_code": "630000",
+    "level": 1,
+    "name_path": "全国/青海省",
+    "year": 0
+  },
+  {
+    "code": "630100000",
+    "name": "西宁市",
+    "parent_code": "630000",
+    "level": 2,
+    "name_path": "全国/青海省/西宁市",
+    "year": 0
+  },
+  {
+    "code": "630200000",
+    "name": "海东市",
+    "parent_code": "630000",
+    "level": 2,
+    "name_path": "全国/青海省/海东市",
+    "year": 0
+  },
+  {
+    "code": "632200000",
+    "name": "海北藏族自治州",
+    "parent_code": "630000",
+    "level": 2,
+    "name_path": "全国/青海省/海北藏族自治州",
+    "year": 0
+  },
+  {
+    "code": "632300000",
+    "name": "黄南藏族自治州",
+    "parent_code": "630000",
+    "level": 2,
+    "name_path": "全国/青海省/黄南藏族自治州",
+    "year": 0
+  },
+  {
+    "code": "632500000",
+    "name": "海南藏族自治州",
+    "parent_code": "630000",
+    "level": 2,
+    "name_path": "全国/青海省/海南藏族自治州",
+    "year": 0
+  },
+  {
+    "code": "632600000",
+    "name": "果洛藏族自治州",
+    "parent_code": "630000",
+    "level": 2,
+    "name_path": "全国/青海省/果洛藏族自治州",
+    "year": 0
+  },
+  {
+    "code": "632700000",
+    "name": "玉树藏族自治州",
+    "parent_code": "630000",
+    "level": 2,
+    "name_path": "全国/青海省/玉树藏族自治州",
+    "year": 0
+  },
+  {
+    "code": "632800000",
+    "name": "海西蒙古族藏族自治州",
+    "parent_code": "630000",
+    "level": 2,
+    "name_path": "全国/青海省/海西蒙古族藏族自治州",
+    "year": 0
+  },
+  {
+    "code": "650000000",
+    "name": "新疆维吾尔自治区",
+    "parent_code": "650000",
+    "level": 1,
+    "name_path": "全国/新疆维吾尔自治区",
+    "year": 0
+  },
+  {
+    "code": "650100000",
+    "name": "乌鲁木齐市",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/乌鲁木齐市",
+    "year": 0
+  },
+  {
+    "code": "650200000",
+    "name": "克拉玛依市",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/克拉玛依市",
+    "year": 0
+  },
+  {
+    "code": "650400000",
+    "name": "吐鲁番市",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/吐鲁番市",
+    "year": 0
+  },
+  {
+    "code": "650500000",
+    "name": "哈密市",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/哈密市",
+    "year": 0
+  },
+  {
+    "code": "652300000",
+    "name": "昌吉回族自治州",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/昌吉回族自治州",
+    "year": 0
+  },
+  {
+    "code": "652700000",
+    "name": "博尔塔拉蒙古自治州",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/博尔塔拉蒙古自治州",
+    "year": 0
+  },
+  {
+    "code": "652800000",
+    "name": "巴音郭楞蒙古自治州",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/巴音郭楞蒙古自治州",
+    "year": 0
+  },
+  {
+    "code": "652900000",
+    "name": "阿克苏地区",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/阿克苏地区",
+    "year": 0
+  },
+  {
+    "code": "653000000",
+    "name": "克孜勒苏柯尔克孜自治州",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/克孜勒苏柯尔克孜自治州",
+    "year": 0
+  },
+  {
+    "code": "653100000",
+    "name": "喀什地区",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/喀什地区",
+    "year": 0
+  },
+  {
+    "code": "653200000",
+    "name": "和田地区",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/和田地区",
+    "year": 0
+  },
+  {
+    "code": "654000000",
+    "name": "伊犁哈萨克自治州",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/伊犁哈萨克自治州",
+    "year": 0
+  },
+  {
+    "code": "654200000",
+    "name": "塔城地区",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/塔城地区",
+    "year": 0
+  },
+  {
+    "code": "654300000",
+    "name": "阿勒泰地区",
+    "parent_code": "650000",
+    "level": 2,
+    "name_path": "全国/新疆维吾尔自治区/阿勒泰地区",
+    "year": 0
+  },
+  {
+    "code": "659001000",
+    "name": "石河子市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/石河子市",
+    "year": 0
+  },
+  {
+    "code": "659002000",
+    "name": "阿拉尔市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/阿拉尔市",
+    "year": 0
+  },
+  {
+    "code": "659003000",
+    "name": "图木舒克市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/图木舒克市",
+    "year": 0
+  },
+  {
+    "code": "659004000",
+    "name": "五家渠市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/五家渠市",
+    "year": 0
+  },
+  {
+    "code": "659005000",
+    "name": "北屯市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/北屯市",
+    "year": 0
+  },
+  {
+    "code": "659006000",
+    "name": "铁门关市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/铁门关市",
+    "year": 0
+  },
+  {
+    "code": "659007000",
+    "name": "双河市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/双河市",
+    "year": 0
+  },
+  {
+    "code": "659008000",
+    "name": "可克达拉市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/可克达拉市",
+    "year": 0
+  },
+  {
+    "code": "659009000",
+    "name": "昆玉市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/昆玉市",
+    "year": 0
+  },
+  {
+    "code": "659010000",
+    "name": "胡杨河市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/胡杨河市",
+    "year": 0
+  },
+  {
+    "code": "659011000",
+    "name": "新星市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/新星市",
+    "year": 0
+  },
+  {
+    "code": "659012000",
+    "name": "白杨市",
+    "parent_code": "650000",
+    "level": 3,
+    "name_path": "全国/新疆维吾尔自治区/白杨市",
+    "year": 0
+  },
+  {
+    "code": "810000000",
+    "name": "香港特别行政区",
+    "parent_code": "810000",
+    "level": 1,
+    "name_path": "全国/香港特别行政区",
+    "year": 0
+  },
+  {
+    "code": "820000000",
+    "name": "澳门特别行政区",
+    "parent_code": "820000",
+    "level": 1,
+    "name_path": "全国/澳门特别行政区",
+    "year": 0
+  }
+]
